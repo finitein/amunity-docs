@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Amunity Privacy Policy</title>
+  <style>
+    :root { color-scheme: light dark; --bg: #faf8f4; --card: #ffffff; --text: #1b1d22; --muted: #5b606b; --accent: #274bdb; --border: rgba(27,29,34,0.1); }
+    @media (prefers-color-scheme: dark) { :root { --bg: #121418; --card: #1b1e24; --text: #f2f3f5; --muted: #a2a8b4; --accent: #6c8cff; --border: rgba(255,255,255,0.12); } }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", sans-serif; background: var(--bg); color: var(--text); line-height: 1.65; }
+    main { max-width: 760px; margin: 0 auto; padding: 48px 20px 72px; }
+    header { margin-bottom: 32px; }
+    h1 { font-size: 32px; letter-spacing: -0.02em; margin: 0 0 8px; }
+    .meta { color: var(--muted); font-size: 14px; margin: 0; }
+    section { background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 24px; margin-bottom: 20px; }
+    h2 { font-size: 19px; margin: 0 0 10px; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    footer { margin-top: 32px; color: var(--muted); font-size: 14px; display: flex; gap: 16px; flex-wrap: wrap; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Amunity Privacy Policy</h1>
+      <p class="meta">Effective Date: December 21, 2026 &middot; Developer: Hunan AetherWit Technology Co.,Ltd.</p>
+    </header>
+
+    <section>
+      <h2>1. Summary: Local-First, Zero Developer Data Collection</h2>
+      <p>Amunity is designed as a private, local-first application. Hunan AetherWit Technology Co.,Ltd. ("we", "our") does <strong>not</strong> collect, transmit, store, sell, or share your personal data, reading history, notes, private chats, or usage analytics on our servers.</p>
+    </section>
+
+    <section>
+      <h2>2. Data Stored on Your Device</h2>
+      <p>All community content, reading articles, bookmarks, web clips, and conversations are stored locally in an on-device SQLite database inside your app sandbox. Optional API keys that you configure are stored exclusively in the iOS Keychain on your device and are never synchronized to our servers.</p>
+    </section>
+
+    <section>
+      <h2>3. Optional Third-Party AI Model Providers (Bring Your Own Key)</h2>
+      <p>Amunity works offline with bundled local curated reading without any network calls. If you voluntarily configure an external AI model provider and API key, prompts and reading context needed to generate your requested content are sent directly from your device to the provider endpoint you selected. Those requests are governed by your chosen provider's privacy policy; we do not proxy, log, or inspect them.</p>
+    </section>
+
+    <section>
+      <h2>4. Permissions and System Capabilities</h2>
+      <p><strong>Camera:</strong> Used strictly on-device when you explicitly choose to scan a QR code to pair another Amunity device locally. Camera frames are never recorded or uploaded.</p>
+      <p><strong>Share Extension &amp; App Group:</strong> When you share a link from Safari or another app using <em>Save to Amunity</em>, the URL is written to a private local App Group container shared only between the Amunity app and its Share Extension.</p>
+      <p><strong>Notifications:</strong> Optional local notifications alert you when background reading updates or discussions finish on your device. No push notification tokens or remote notification servers are used.</p>
+    </section>
+
+    <section>
+      <h2>5. Tracking, Advertising, and Third-Party Analytics</h2>
+      <p>Amunity contains no third-party advertising SDKs, no behavioral tracking, and no telemetry or crash-analytics SDKs.</p>
+    </section>
+
+    <section>
+      <h2>6. Data Control and Deletion</h2>
+      <p>Because all data stays on your device, you have complete control at all times. You may delete individual profiles or data inside Settings, export backups locally, or uninstall Amunity to remove all locally stored data and Keychain credentials.</p>
+    </section>
+
+    <section>
+      <h2>7. Contact</h2>
+      <p>If you have questions about this Privacy Policy, please contact <a href="mailto:support@aetherwit.com">support@aetherwit.com</a>.</p>
+    </section>
+
+    <footer>
+      <span>&copy; 2026 AetherWit Co.,Ltd.</span>
+      <a href="./index.html">Support</a>
+    </footer>
+  </main>
+</body>
+</html>
